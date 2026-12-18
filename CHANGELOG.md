@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2: security update (2026-12-18)
+
+Dependency fixes, no change to the app itself: `cross-spawn` (critical), `undici` and `tar` (high), `vite` in the viewer, and the electron-builder / electron-updater patch releases. `tar` is pinned to 8.x with an override (electron-builder still asks for 7.x). The viewer has no known vulnerability left; the moderate advisories that remain are in the build toolchain.
+
 ## 1.2.1: security update (2026-10-21)
 
 Electron 44.9.3: the bundled trust store now rejects the eight compromised eMudhra intermediate CAs (fixed in Electron 44.9.1). No other change.
